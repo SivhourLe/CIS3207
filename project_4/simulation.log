@@ -1,0 +1,223 @@
+TUID=tut69802 CUSTOMERS=20 TABLES=8 WAITERS=2 CHEFS=2
+[T+00.000] [SIM     ] simulation started
+[T+00.001] [CUSTOMER] cid=0 state=ARRIVING customer arrived
+[T+00.001] [CUSTOMER] cid=0 state=QUEUED customer queued for a table
+[T+00.001] [WAITER  ] wid=0 cid=0 load=1 waiter seated customer
+[T+00.001] [CUSTOMER] cid=0 state=SEATED tid=0 customer seated
+[T+00.001] [CUSTOMER] cid=1 state=ARRIVING customer arrived
+[T+00.001] [CUSTOMER] cid=1 state=QUEUED customer queued for a table
+[T+00.001] [WAITER  ] wid=1 cid=1 load=1 waiter seated customer
+[T+00.001] [CUSTOMER] cid=1 state=SEATED tid=1 customer seated
+[T+00.001] [CUSTOMER] cid=2 state=ARRIVING customer arrived
+[T+00.001] [CUSTOMER] cid=2 state=QUEUED customer queued for a table
+[T+00.001] [CUSTOMER] cid=3 state=ARRIVING customer arrived
+[T+00.001] [CUSTOMER] cid=3 state=QUEUED customer queued for a table
+[T+00.001] [CUSTOMER] cid=4 state=ARRIVING customer arrived
+[T+00.001] [CUSTOMER] cid=4 state=QUEUED customer queued for a table
+[T+00.002] [CUSTOMER] cid=5 state=ARRIVING customer arrived
+[T+00.002] [CUSTOMER] cid=5 state=QUEUED customer queued for a table
+[T+00.002] [CUSTOMER] cid=6 state=ARRIVING customer arrived
+[T+00.002] [CUSTOMER] cid=6 state=QUEUED customer queued for a table
+[T+00.002] [CUSTOMER] cid=7 state=ARRIVING customer arrived
+[T+00.002] [CUSTOMER] cid=7 state=QUEUED customer queued for a table
+[T+00.002] [CUSTOMER] cid=8 state=ARRIVING customer arrived
+[T+00.002] [CUSTOMER] cid=8 state=QUEUED customer queued for a table
+[T+00.002] [CUSTOMER] cid=9 state=ARRIVING customer arrived
+[T+00.002] [CUSTOMER] cid=9 state=QUEUED customer queued for a table
+[T+00.002] [CUSTOMER] cid=10 state=ARRIVING customer arrived
+[T+00.002] [CUSTOMER] cid=10 state=QUEUED customer queued for a table
+[T+00.002] [CUSTOMER] cid=11 state=ARRIVING customer arrived
+[T+00.002] [CUSTOMER] cid=11 state=QUEUED customer queued for a table
+[T+00.003] [CUSTOMER] cid=12 state=ARRIVING customer arrived
+[T+00.003] [CUSTOMER] cid=12 state=QUEUED customer queued for a table
+[T+00.003] [CUSTOMER] cid=13 state=ARRIVING customer arrived
+[T+00.003] [CUSTOMER] cid=13 state=QUEUED customer queued for a table
+[T+00.003] [CUSTOMER] cid=14 state=ARRIVING customer arrived
+[T+00.003] [CUSTOMER] cid=14 state=QUEUED customer queued for a table
+[T+00.003] [CUSTOMER] cid=15 state=ARRIVING customer arrived
+[T+00.003] [CUSTOMER] cid=15 state=QUEUED customer queued for a table
+[T+00.003] [CUSTOMER] cid=16 state=ARRIVING customer arrived
+[T+00.003] [CUSTOMER] cid=16 state=QUEUED customer queued for a table
+[T+00.003] [CUSTOMER] cid=17 state=ARRIVING customer arrived
+[T+00.003] [CUSTOMER] cid=17 state=QUEUED customer queued for a table
+[T+00.003] [CUSTOMER] cid=18 state=ARRIVING customer arrived
+[T+00.003] [CUSTOMER] cid=18 state=QUEUED customer queued for a table
+[T+00.004] [CUSTOMER] cid=19 state=ARRIVING customer arrived
+[T+00.004] [CUSTOMER] cid=19 state=QUEUED customer queued for a table
+[T+00.080] [CUSTOMER] cid=1 state=ORDERING tid=1 customer ordering
+[T+00.080] [CUSTOMER] cid=1 state=WAITING_FOR_MEAL tid=1 customer waiting for meal
+[T+00.080] [WAITER  ] wid=1 cid=1 item=SUSHI qlen=1 order placed
+[T+00.080] [WAITER  ] wid=1 cid=2 load=2 waiter seated customer
+[T+00.080] [CUSTOMER] cid=2 state=SEATED tid=2 customer seated
+[T+00.216] [CUSTOMER] cid=2 state=ORDERING tid=2 customer ordering
+[T+00.216] [CUSTOMER] cid=2 state=WAITING_FOR_MEAL tid=2 customer waiting for meal
+[T+00.216] [WAITER  ] wid=1 cid=2 item=SUSHI qlen=1 order placed
+[T+00.216] [WAITER  ] wid=1 cid=3 load=3 waiter seated customer
+[T+00.216] [CUSTOMER] cid=3 state=SEATED tid=3 customer seated
+[T+00.281] [CUSTOMER] cid=0 state=ORDERING tid=0 customer ordering
+[T+00.281] [CUSTOMER] cid=0 state=WAITING_FOR_MEAL tid=0 customer waiting for meal
+[T+00.281] [WAITER  ] wid=0 cid=0 item=PASTA qlen=1 order placed
+[T+00.281] [WAITER  ] wid=0 cid=4 load=2 waiter seated customer
+[T+00.281] [CUSTOMER] cid=4 state=SEATED tid=4 customer seated
+[T+00.402] [CUSTOMER] cid=3 state=ORDERING tid=3 customer ordering
+[T+00.402] [CUSTOMER] cid=3 state=WAITING_FOR_MEAL tid=3 customer waiting for meal
+[T+00.403] [WAITER  ] wid=1 cid=3 item=TACOS qlen=2 order placed
+[T+00.403] [WAITER  ] wid=1 cid=5 load=4 waiter seated customer
+[T+00.403] [CUSTOMER] cid=5 state=SEATED tid=5 customer seated
+[T+00.528] [CUSTOMER] cid=5 state=ORDERING tid=5 customer ordering
+[T+00.528] [CUSTOMER] cid=5 state=WAITING_FOR_MEAL tid=5 customer waiting for meal
+[T+00.528] [WAITER  ] wid=1 cid=5 item=STEAK qlen=3 order placed
+[T+00.580] [CUSTOMER] cid=4 state=ORDERING tid=4 customer ordering
+[T+00.580] [CUSTOMER] cid=4 state=WAITING_FOR_MEAL tid=4 customer waiting for meal
+[T+00.580] [WAITER  ] wid=0 cid=4 item=STEAK qlen=4 order placed
+[T+00.580] [WAITER  ] wid=0 cid=6 load=3 waiter seated customer
+[T+00.580] [CUSTOMER] cid=6 state=SEATED tid=6 customer seated
+[T+00.581] [CHEF    ] chid=0 cid=1 item=SUSHI meal ready
+[T+00.581] [CUSTOMER] cid=1 state=EATING tid=1 customer eating
+[T+00.755] [CUSTOMER] cid=6 state=ORDERING tid=6 customer ordering
+[T+00.756] [CUSTOMER] cid=6 state=WAITING_FOR_MEAL tid=6 customer waiting for meal
+[T+00.756] [WAITER  ] wid=0 cid=6 item=SOUP qlen=4 order placed
+[T+00.756] [WAITER  ] wid=0 cid=7 load=4 waiter seated customer
+[T+00.756] [CUSTOMER] cid=7 state=SEATED tid=7 customer seated
+[T+00.961] [CUSTOMER] cid=7 state=ORDERING tid=7 customer ordering
+[T+00.961] [CUSTOMER] cid=7 state=WAITING_FOR_MEAL tid=7 customer waiting for meal
+[T+00.961] [WAITER  ] wid=0 cid=7 item=SUSHI qlen=5 order placed
+[T+00.966] [CHEF    ] chid=0 cid=0 item=PASTA meal ready
+[T+00.966] [CUSTOMER] cid=0 state=EATING tid=0 customer eating
+[T+00.978] [CHEF    ] chid=1 cid=2 item=SUSHI meal ready
+[T+00.979] [CUSTOMER] cid=2 state=EATING tid=2 customer eating
+[T+01.332] [CHEF    ] chid=1 cid=5 item=STEAK meal ready
+[T+01.332] [CUSTOMER] cid=5 state=EATING tid=5 customer eating
+[T+01.451] [CHEF    ] chid=0 cid=3 item=TACOS meal ready
+[T+01.451] [CUSTOMER] cid=3 state=EATING tid=3 customer eating
+[T+01.987] [CUSTOMER] cid=2 state=LEAVING tid=2 customer leaving
+[T+01.987] [WAITER  ] wid=1 cid=2 load=3 waiter released customer
+[T+01.987] [WAITER  ] wid=1 cid=8 load=4 waiter seated customer
+[T+01.987] [CUSTOMER] cid=8 state=SEATED tid=2 customer seated
+[T+02.031] [CUSTOMER] cid=0 state=LEAVING tid=0 customer leaving
+[T+02.031] [WAITER  ] wid=0 cid=0 load=3 waiter released customer
+[T+02.031] [WAITER  ] wid=0 cid=9 load=4 waiter seated customer
+[T+02.031] [CUSTOMER] cid=9 state=SEATED tid=0 customer seated
+[T+02.044] [CHEF    ] chid=0 cid=6 item=SOUP meal ready
+[T+02.044] [CUSTOMER] cid=6 state=EATING tid=6 customer eating
+[T+02.118] [CHEF    ] chid=1 cid=4 item=STEAK meal ready
+[T+02.118] [CUSTOMER] cid=4 state=EATING tid=4 customer eating
+[T+02.139] [CUSTOMER] cid=8 state=ORDERING tid=2 customer ordering
+[T+02.139] [CUSTOMER] cid=8 state=WAITING_FOR_MEAL tid=2 customer waiting for meal
+[T+02.139] [WAITER  ] wid=1 cid=8 item=STEAK qlen=1 order placed
+[T+02.195] [CUSTOMER] cid=9 state=ORDERING tid=0 customer ordering
+[T+02.195] [CUSTOMER] cid=9 state=WAITING_FOR_MEAL tid=0 customer waiting for meal
+[T+02.195] [WAITER  ] wid=0 cid=9 item=PASTA qlen=1 order placed
+[T+02.636] [CHEF    ] chid=1 cid=8 item=STEAK meal ready
+[T+02.636] [CUSTOMER] cid=8 state=EATING tid=2 customer eating
+[T+02.668] [CHEF    ] chid=0 cid=7 item=SUSHI meal ready
+[T+02.668] [CUSTOMER] cid=7 state=EATING tid=7 customer eating
+[T+03.151] [CHEF    ] chid=1 cid=9 item=PASTA meal ready
+[T+03.152] [CUSTOMER] cid=9 state=EATING tid=0 customer eating
+[T+03.155] [CUSTOMER] cid=1 state=LEAVING tid=1 customer leaving
+[T+03.155] [WAITER  ] wid=1 cid=1 load=3 waiter released customer
+[T+03.155] [WAITER  ] wid=1 cid=10 load=4 waiter seated customer
+[T+03.155] [CUSTOMER] cid=10 state=SEATED tid=1 customer seated
+[T+03.265] [CUSTOMER] cid=5 state=LEAVING tid=5 customer leaving
+[T+03.265] [WAITER  ] wid=1 cid=5 load=3 waiter released customer
+[T+03.330] [CUSTOMER] cid=10 state=ORDERING tid=1 customer ordering
+[T+03.330] [CUSTOMER] cid=10 state=WAITING_FOR_MEAL tid=1 customer waiting for meal
+[T+03.330] [WAITER  ] wid=1 cid=10 item=TACOS qlen=1 order placed
+[T+03.330] [WAITER  ] wid=1 cid=11 load=4 waiter seated customer
+[T+03.330] [CUSTOMER] cid=11 state=SEATED tid=5 customer seated
+[T+03.388] [CUSTOMER] cid=3 state=LEAVING tid=3 customer leaving
+[T+03.388] [WAITER  ] wid=1 cid=3 load=3 waiter released customer
+[T+03.452] [CUSTOMER] cid=11 state=ORDERING tid=5 customer ordering
+[T+03.452] [CUSTOMER] cid=11 state=WAITING_FOR_MEAL tid=5 customer waiting for meal
+[T+03.452] [WAITER  ] wid=1 cid=11 item=SOUP qlen=1 order placed
+[T+03.452] [WAITER  ] wid=1 cid=12 load=4 waiter seated customer
+[T+03.452] [CUSTOMER] cid=12 state=SEATED tid=3 customer seated
+[T+03.564] [CUSTOMER] cid=4 state=LEAVING tid=4 customer leaving
+[T+03.564] [WAITER  ] wid=0 cid=4 load=3 waiter released customer
+[T+03.564] [WAITER  ] wid=0 cid=13 load=4 waiter seated customer
+[T+03.564] [CUSTOMER] cid=13 state=SEATED tid=4 customer seated
+[T+03.727] [CUSTOMER] cid=13 state=ORDERING tid=4 customer ordering
+[T+03.727] [CUSTOMER] cid=13 state=WAITING_FOR_MEAL tid=4 customer waiting for meal
+[T+03.727] [WAITER  ] wid=0 cid=13 item=SUSHI qlen=1 order placed
+[T+03.752] [CUSTOMER] cid=12 state=ORDERING tid=3 customer ordering
+[T+03.752] [CUSTOMER] cid=12 state=WAITING_FOR_MEAL tid=3 customer waiting for meal
+[T+03.752] [WAITER  ] wid=1 cid=12 item=BURGER qlen=2 order placed
+[T+03.932] [CHEF    ] chid=0 cid=10 item=TACOS meal ready
+[T+03.932] [CUSTOMER] cid=10 state=EATING tid=1 customer eating
+[T+03.963] [CUSTOMER] cid=7 state=LEAVING tid=7 customer leaving
+[T+03.963] [WAITER  ] wid=0 cid=7 load=3 waiter released customer
+[T+03.963] [WAITER  ] wid=0 cid=14 load=4 waiter seated customer
+[T+03.963] [CUSTOMER] cid=14 state=SEATED tid=7 customer seated
+[T+04.068] [CHEF    ] chid=1 cid=11 item=SOUP meal ready
+[T+04.068] [CUSTOMER] cid=11 state=EATING tid=5 customer eating
+[T+04.074] [CUSTOMER] cid=14 state=ORDERING tid=7 customer ordering
+[T+04.074] [CUSTOMER] cid=14 state=WAITING_FOR_MEAL tid=7 customer waiting for meal
+[T+04.074] [WAITER  ] wid=0 cid=14 item=TACOS qlen=1 order placed
+[T+04.292] [CHEF    ] chid=0 cid=13 item=SUSHI meal ready
+[T+04.292] [CUSTOMER] cid=13 state=EATING tid=4 customer eating
+[T+04.391] [CUSTOMER] cid=9 state=LEAVING tid=0 customer leaving
+[T+04.391] [WAITER  ] wid=0 cid=9 load=3 waiter released customer
+[T+04.391] [WAITER  ] wid=0 cid=15 load=4 waiter seated customer
+[T+04.391] [CUSTOMER] cid=15 state=SEATED tid=0 customer seated
+[T+04.411] [CUSTOMER] cid=6 state=LEAVING tid=6 customer leaving
+[T+04.411] [WAITER  ] wid=0 cid=6 load=3 waiter released customer
+[T+04.680] [CUSTOMER] cid=15 state=ORDERING tid=0 customer ordering
+[T+04.680] [CUSTOMER] cid=15 state=WAITING_FOR_MEAL tid=0 customer waiting for meal
+[T+04.680] [WAITER  ] wid=0 cid=15 item=SUSHI qlen=1 order placed
+[T+04.680] [WAITER  ] wid=0 cid=16 load=4 waiter seated customer
+[T+04.680] [CUSTOMER] cid=16 state=SEATED tid=6 customer seated
+[T+04.768] [CUSTOMER] cid=16 state=ORDERING tid=6 customer ordering
+[T+04.768] [CUSTOMER] cid=16 state=WAITING_FOR_MEAL tid=6 customer waiting for meal
+[T+04.768] [WAITER  ] wid=0 cid=16 item=SUSHI qlen=2 order placed
+[T+04.797] [CHEF    ] chid=1 cid=12 item=BURGER meal ready
+[T+04.797] [CUSTOMER] cid=12 state=EATING tid=3 customer eating
+[T+05.029] [CHEF    ] chid=0 cid=14 item=TACOS meal ready
+[T+05.029] [CUSTOMER] cid=14 state=EATING tid=7 customer eating
+[T+05.250] [CHEF    ] chid=1 cid=15 item=SUSHI meal ready
+[T+05.250] [CUSTOMER] cid=15 state=EATING tid=0 customer eating
+[T+05.390] [CUSTOMER] cid=8 state=LEAVING tid=2 customer leaving
+[T+05.391] [WAITER  ] wid=1 cid=8 load=3 waiter released customer
+[T+05.391] [WAITER  ] wid=1 cid=17 load=4 waiter seated customer
+[T+05.391] [CUSTOMER] cid=17 state=SEATED tid=2 customer seated
+[T+05.605] [CUSTOMER] cid=10 state=LEAVING tid=1 customer leaving
+[T+05.605] [WAITER  ] wid=1 cid=10 load=3 waiter released customer
+[T+05.658] [CUSTOMER] cid=17 state=ORDERING tid=2 customer ordering
+[T+05.658] [CUSTOMER] cid=17 state=WAITING_FOR_MEAL tid=2 customer waiting for meal
+[T+05.658] [WAITER  ] wid=1 cid=17 item=SALAD qlen=1 order placed
+[T+05.658] [WAITER  ] wid=1 cid=18 load=4 waiter seated customer
+[T+05.658] [CUSTOMER] cid=18 state=SEATED tid=1 customer seated
+[T+05.715] [CHEF    ] chid=0 cid=16 item=SUSHI meal ready
+[T+05.715] [CUSTOMER] cid=16 state=EATING tid=6 customer eating
+[T+05.917] [CUSTOMER] cid=18 state=ORDERING tid=1 customer ordering
+[T+05.917] [CUSTOMER] cid=18 state=WAITING_FOR_MEAL tid=1 customer waiting for meal
+[T+05.918] [WAITER  ] wid=1 cid=18 item=SALAD qlen=1 order placed
+[T+06.454] [CHEF    ] chid=1 cid=17 item=SALAD meal ready
+[T+06.454] [CUSTOMER] cid=17 state=EATING tid=2 customer eating
+[T+06.668] [CHEF    ] chid=0 cid=18 item=SALAD meal ready
+[T+06.668] [CUSTOMER] cid=18 state=EATING tid=1 customer eating
+[T+06.671] [CUSTOMER] cid=11 state=LEAVING tid=5 customer leaving
+[T+06.672] [WAITER  ] wid=1 cid=11 load=3 waiter released customer
+[T+06.672] [WAITER  ] wid=1 cid=19 load=4 waiter seated customer
+[T+06.672] [CUSTOMER] cid=19 state=SEATED tid=5 customer seated
+[T+06.729] [CUSTOMER] cid=19 state=ORDERING tid=5 customer ordering
+[T+06.729] [CUSTOMER] cid=19 state=WAITING_FOR_MEAL tid=5 customer waiting for meal
+[T+06.729] [WAITER  ] wid=1 cid=19 item=TACOS qlen=1 order placed
+[T+06.838] [CUSTOMER] cid=13 state=LEAVING tid=4 customer leaving
+[T+06.838] [WAITER  ] wid=0 cid=13 load=3 waiter released customer
+[T+06.858] [CUSTOMER] cid=12 state=LEAVING tid=3 customer leaving
+[T+06.858] [WAITER  ] wid=1 cid=12 load=3 waiter released customer
+[T+07.258] [CUSTOMER] cid=15 state=LEAVING tid=0 customer leaving
+[T+07.258] [WAITER  ] wid=0 cid=15 load=2 waiter released customer
+[T+07.315] [CHEF    ] chid=1 cid=19 item=TACOS meal ready
+[T+07.315] [CUSTOMER] cid=19 state=EATING tid=5 customer eating
+[T+08.010] [CUSTOMER] cid=14 state=LEAVING tid=7 customer leaving
+[T+08.010] [WAITER  ] wid=0 cid=14 load=1 waiter released customer
+[T+08.030] [CUSTOMER] cid=18 state=LEAVING tid=1 customer leaving
+[T+08.030] [WAITER  ] wid=1 cid=18 load=2 waiter released customer
+[T+08.157] [CUSTOMER] cid=16 state=LEAVING tid=6 customer leaving
+[T+08.157] [WAITER  ] wid=0 cid=16 load=0 waiter released customer
+[T+08.629] [CUSTOMER] cid=19 state=LEAVING tid=5 customer leaving
+[T+08.629] [WAITER  ] wid=1 cid=19 load=1 waiter released customer
+[T+09.383] [CUSTOMER] cid=17 state=LEAVING tid=2 customer leaving
+[T+09.383] [WAITER  ] wid=1 cid=17 load=0 waiter released customer
+[T+09.384] [SIM     ] DONE total_served=20
