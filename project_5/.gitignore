@@ -1,0 +1,11 @@
+*.o
+*.a
+*.disk
+*.exe
+test_week1
+test_week2
+test_week3
+persist_write
+persist_check
+demo_run1
+demo_run2
