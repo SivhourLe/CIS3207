@@ -1,0 +1,19 @@
+Project 3 — Deliverable 1 Assessment
+============================================================
+
+[PASS]  make succeeds and binary exists
+[PASS]  Shell launches and shows prompt
+[PASS]  /bin/ls produces directory listing
+[PASS]  /bin/echo hello world  →  'hello world'
+[PASS]  /usr/bin/grep banana /tmp/tush_d1_fruit.txt  →  'banana'
+[PASS]  Error message printed after bad execv
+[PASS]  Shell survives (does not exit)
+[PASS]  Shell does not double-prompt (child did not re-enter shell loop)
+[PASS]  'ls' (no slash) produces output
+[PASS]  'echo hello world' (no slash) prints correctly
+[PASS]  Bad simple command: error reported
+[PASS]  Bad simple command: shell survives
+[PASS]  'cd /tmp' produces no error
+[PASS]  After 'cd /tmp', ls shows /tmp contents
+
+Total: 14/14 passed

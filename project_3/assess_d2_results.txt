@@ -1,0 +1,19 @@
+Project 3 — Deliverable 2 Assessment
+============================================================
+
+[PASS]  make succeeds
+[PASS]  ls > file: no directory listing on terminal
+[PASS]  ls > file: output file created
+[PASS]  ls > file: file has content
+[PASS]  ls > file: content looks like directory listing
+[PASS]  > truncates existing file
+[PASS]  sort < file: output correctly sorted
+[PASS]  sort < in > out: no terminal output
+[PASS]  sort < in > out: output file created
+[PASS]  sort < in > out: file has sorted content
+[PASS]  sleep 5 &: re-prompts in < 2.0s  (got 0.22s)
+[PASS]  sleep 5 &: PID printed
+[PASS]  Shell alive after background job
+[PASS]  Shell responds to commands after &
+
+Total: 14/14 passed
